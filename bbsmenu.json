@@ -1,6 +1,6 @@
 {
-  "last_modify_string": "2026/04/18(Sat) 00:00:00",
-  "last_modify": 1776438000,
+  "last_modify_string": "2026/12/12(Sat) 05:55:55",
+  "last_modify": 1797022555,
   "menu_list": [
     {
       "category_name": "一般カテゴリ",
@@ -504,7 +504,7 @@
     {
       "category_name": "アダルトカテゴリ",
       "category_number": "2",
-      "category_total": 43,
+      "category_total": 44,
       "category_content": [
         {
           "category_name": "人気(18禁)",
@@ -692,13 +692,21 @@
           "category_order": 23,
           "category": 2
         },
+        {
+          "category_name": "フェチ(18禁)",
+          "board_name": "生成AIリンク踏み合い",
+          "url": "https://5chan.jp/r18ailink/",
+          "directory_name": "r18ailink",
+          "category_order": 24,
+          "category": 2
+        },
 
         {
           "category_name": "マニア(18禁)",
           "board_name": "SM・調教・緊縛",
           "url": "https://5chan.jp/r18kinbaku/",
           "directory_name": "r18kinbaku",
-          "category_order": 24,
+          "category_order": 25,
           "category": 2
         },
         {
@@ -706,7 +714,7 @@
           "board_name": "女装・男の娘",
           "url": "https://5chan.jp/r18zyosou/",
           "directory_name": "r18zyosou",
-          "category_order": 25,
+          "category_order": 26,
           "category": 2
         },
         {
@@ -714,7 +722,7 @@
           "board_name": "ニューハーフ",
           "url": "https://5chan.jp/r18shemale/",
           "directory_name": "r18shemale",
-          "category_order": 26,
+          "category_order": 27,
           "category": 2
         },
         {
@@ -722,7 +730,7 @@
           "board_name": "ゲイ",
           "url": "https://5chan.jp/r18gay/",
           "directory_name": "r18gay",
-          "category_order": 27,
+          "category_order": 28,
           "category": 2
         },
         {
@@ -730,7 +738,7 @@
           "board_name": "スカトロ",
           "url": "https://5chan.jp/r18sukatoro/",
           "directory_name": "r18sukatoro",
-          "category_order": 28,
+          "category_order": 29,
           "category": 2
         },
         {
@@ -738,7 +746,7 @@
           "board_name": "ラブドール",
           "url": "https://5chan.jp/r18lovedoll/",
           "directory_name": "r18lovedoll",
-          "category_order": 29,
+          "category_order": 30,
           "category": 2
         },
 
@@ -747,7 +755,7 @@
           "board_name": "風俗",
           "url": "https://5chan.jp/r18huzoku/",
           "directory_name": "r18huzoku",
-          "category_order": 30,
+          "category_order": 31,
           "category": 2
         },
         {
@@ -755,7 +763,7 @@
           "board_name": "オナニー",
           "url": "https://5chan.jp/r18masturbation/",
           "directory_name": "r18masturbation",
-          "category_order": 31,
+          "category_order": 32,
           "category": 2
         },
         {
@@ -763,7 +771,7 @@
           "board_name": "アダルトグッズ",
           "url": "https://5chan.jp/r18goods/",
           "directory_name": "r18goods",
-          "category_order": 32,
+          "category_order": 33,
           "category": 2
         },
         {
@@ -771,7 +779,7 @@
           "board_name": "性の悩み",
           "url": "https://5chan.jp/r18talk/",
           "directory_name": "r18talk",
-          "category_order": 33,
+          "category_order": 34,
           "category": 2
         },
 
@@ -780,7 +788,7 @@
           "board_name": "北海道総合(18禁)",
           "url": "https://5chan.jp/r18hokkaido/",
           "directory_name": "r18hokkaido",
-          "category_order": 34,
+          "category_order": 35,
           "category": 2
         },
         {
@@ -788,7 +796,7 @@
           "board_name": "東北総合(18禁)",
           "url": "https://5chan.jp/r18touhoku/",
           "directory_name": "r18touhoku",
-          "category_order": 35,
+          "category_order": 36,
           "category": 2
         },
         {
@@ -796,7 +804,7 @@
           "board_name": "関東総合(18禁)",
           "url": "https://5chan.jp/r18kanto/",
           "directory_name": "r18kanto",
-          "category_order": 36,
+          "category_order": 37,
           "category": 2
         },
         {
@@ -804,7 +812,7 @@
           "board_name": "東京総合(18禁)",
           "url": "https://5chan.jp/r18tokyo/",
           "directory_name": "r18tokyo",
-          "category_order": 37,
+          "category_order": 38,
           "category": 2
         },
         {
@@ -812,7 +820,7 @@
           "board_name": "北陸総合(18禁)",
           "url": "https://5chan.jp/r18hokuriku/",
           "directory_name": "r18hokuriku",
-          "category_order": 38,
+          "category_order": 39,
           "category": 2
         },
         {
@@ -820,7 +828,7 @@
           "board_name": "中部総合(18禁)",
           "url": "https://5chan.jp/r18tyubu/",
           "directory_name": "r18tyubu",
-          "category_order": 39,
+          "category_order": 40,
           "category": 2
         },
         {
@@ -828,7 +836,7 @@
           "board_name": "関西総合(18禁)",
           "url": "https://5chan.jp/r18kinki/",
           "directory_name": "r18kinki",
-          "category_order": 40,
+          "category_order": 41,
           "category": 2
         },
         {
@@ -836,7 +844,7 @@
           "board_name": "中国総合(18禁)",
           "url": "https://5chan.jp/r18tyugoku/",
           "directory_name": "r18tyugoku",
-          "category_order": 41,
+          "category_order": 42,
           "category": 2
         },
         {
@@ -844,7 +852,7 @@
           "board_name": "四国総合(18禁)",
           "url": "https://5chan.jp/r18shikoku/",
           "directory_name": "r18shikoku",
-          "category_order": 42,
+          "category_order": 43,
           "category": 2
         },
         {
@@ -852,7 +860,7 @@
           "board_name": "九州・沖縄総合(18禁)",
           "url": "https://5chan.jp/r18kyusyu/",
           "directory_name": "r18kyusyu",
-          "category_order": 43,
+          "category_order": 44,
           "category": 2
         }
       ]
